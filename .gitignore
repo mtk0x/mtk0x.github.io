@@ -1,0 +1,8 @@
+# このリポは公開。ワークスペースの案内と資格情報らしい名前を入れない
+CLAUDE.md
+.env*
+*.pem
+*.key
+credentials/
+**/credentials.json
+**/token.json
